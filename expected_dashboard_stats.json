@@ -1,0 +1,50 @@
+{
+  "flussonic_total_channels": 584,
+  "category_counts": {
+    "Afghan": 8,
+    "Bangla": 58,
+    "Indian_HD": 88,
+    "Indian_SD": 120,
+    "Kanada": 20,
+    "Malayalam": 42,
+    "Nepali": 6,
+    "Pakistani": 93,
+    "Persian": 2,
+    "Punjabi": 17,
+    "RD_USA": 14,
+    "Tamil": 74,
+    "Telugu": 42
+  },
+  "token": "aGeuNOgsH21",
+  "token_auth_backends": [
+    "Afghan",
+    "Bangla",
+    "Indian_HD",
+    "Indian_SD",
+    "Kanada",
+    "Malayalam",
+    "Nepali",
+    "Pakistani",
+    "Persian",
+    "Punjabi",
+    "Tamil",
+    "Telugu"
+  ],
+  "expected_channel_categories_for_token": 12,
+  "expected_allowed_channels_for_token": 570,
+  "expected_categories_for_token": [
+    "Afghan",
+    "Bangla",
+    "Indian_HD",
+    "Indian_SD",
+    "Kanada",
+    "Malayalam",
+    "Nepali",
+    "Pakistani",
+    "Persian",
+    "Punjabi",
+    "Tamil",
+    "Telugu"
+  ],
+  "binding_policy": "The installer does not edit /etc/flussonic/flussonic.conf and does not change on_play http://127.0.0.1:8091/auth session_keys=ip,name,proto,token."
+}

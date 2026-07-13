@@ -1,0 +1,11 @@
+{
+  "package": "motive-flussonic-dashboard-v1.3.2-full",
+  "application_version": "1.3.2",
+  "mapping_total_channels": 584,
+  "mapping_categories": 13,
+  "expected_categories_for_aGeuNOgsH21": 12,
+  "expected_allowed_channels_for_aGeuNOgsH21": 570,
+  "flussonic_config_included": false,
+  "reason_flussonic_config_excluded": "Production config contains credentials, tokens and private source URLs.",
+  "advanced_v1_4_privileges_implemented": false
+}

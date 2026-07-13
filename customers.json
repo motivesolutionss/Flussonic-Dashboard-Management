@@ -1,0 +1,25 @@
+[
+  {
+    "customer_name": "Local Demo Customer",
+    "token": "demo-token-001",
+    "user_id": "demo-user-001",
+    "total_sessions_allowed": 2,
+    "expiry_date": "2027-12-31",
+    "allowed_channels": [
+      "Demo_Channel_1",
+      "Demo_Channel_2"
+    ],
+    "notes": "Local macOS demo customer for dashboard testing."
+  },
+  {
+    "customer_name": "QA Test Customer",
+    "token": "demo-token-002",
+    "user_id": "demo-user-002",
+    "total_sessions_allowed": 1,
+    "expiry_date": "2027-12-31",
+    "allowed_channels": [
+      "Demo_Channel_3"
+    ],
+    "notes": "Secondary local test customer."
+  }
+]
